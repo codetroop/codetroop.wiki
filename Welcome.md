@@ -23,4 +23,4 @@ You can engage as a coder, designer or consultant at various levels:
 
 ### Where do I start?
 
-_There will be a signup form here soon!_
+Apply to be part of the community here: https://christian928674.typeform.com/to/oinAvD
