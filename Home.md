@@ -24,3 +24,7 @@ You can engage as a coder, designer or consultant at various levels:
 ### Where do I start?
 
 Apply to be part of the community here: https://christian928674.typeform.com/to/oinAvD
+
+## Co-create the Codetroop organization
+
+We build the company community together. Visit the project site: https://github.com/orgs/codetroop/projects/2
