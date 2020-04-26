@@ -1,4 +1,4 @@
-# IT Tools we use at Codetroop
+# Tools we use at Codetroop
 
 ## GitHub
 https://github.com/codetroop
