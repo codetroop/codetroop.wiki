@@ -35,3 +35,7 @@ No-one is forced or coerced into doing any work. All work is accepted by the ind
 ## We honor our commitments
 
 When we have accepted an assignment or promised to deliver something, we honor our commitment to do so. If we can't deliver as promised, we quickly communicate and negotiate a new commitment.
+
+## Evolutionary purpose and principles
+
+The Codetroop is purpose-driven and principle-based. The purpose and the principles evolves through the work of the community. We build the organization together.
