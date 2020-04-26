@@ -2,6 +2,8 @@
 
 We are a virtual global community of coders, designers and consultants. We design and build web and mobile apps, and code deep tech.
 
+Everything we do is transparent, unless it needs to be secret (such as clients' projects). What you see here on GitHub, is who we are and what we do. When we engage with a client, we work together here on GitHub or in other online tools.
+
 Check out our services and contact us at our Facebook page: https://www.facebook.com/codetroop/
 
 ## Join the community
