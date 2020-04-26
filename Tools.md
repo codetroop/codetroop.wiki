@@ -14,6 +14,11 @@ https://codetroop.slack.com/
 
 Internal communication in the community and with our clients. All tools are tied to Slack for efficient notifications.
 
+## Facebook Page
+https://www.facebook.com/codetroop/
+
+Marketing window with our services and a way to contact us for clients.
+
 ## TypeForm
 Used for applications to the community.
 
