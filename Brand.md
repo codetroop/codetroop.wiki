@@ -1,6 +1,6 @@
 # The Codetroop brand
 
-Motto: "We love coding"
+Motto: "The joy of coding"
 
 Purpose: To bring people together from all over the world in an online community, and build amazing software solutions together.
 
