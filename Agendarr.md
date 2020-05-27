@@ -127,3 +127,5 @@ Current file structure:
     src/services/types.js
     src/services/reducer.js
     src/services/actions.js
+
+![App component tree](/codetroop/codetroop/wiki/images/Agendarr_App_component_tree.png)
