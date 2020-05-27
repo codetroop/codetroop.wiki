@@ -1,5 +1,8 @@
-# Product: Agendarr
-The first product being developed by the Codetroop community is a tool for collaboratively create meeting agendas. The vision is that meetings should be efficient, effective and enjoyable.
+# The Agendarr project - technology stack and developer practice
+
+> Read this document carefully if you're going to contribute to the Agendarr project!
+
+Agendarr is the first product being developed by the Codetroop community is a tool for collaboratively create meeting agendas. The vision is that meetings should be efficient, effective and enjoyable.
 
 The service is online at <https://agendarr.com>.
 
@@ -128,4 +131,38 @@ Current file structure:
     src/services/reducer.js
     src/services/actions.js
 
+# React component tree (DOM)
+See picture below for current high-level React component tree.
+
+`Header component above App with logotype and instructions`
+
 ![App component tree](/codetroop/codetroop/wiki/images/Agendarr_App_component_tree.png)
+
+`Footer component beneath App with User Feedback Form and copyright notice`
+
+# Source code versioning with GitHub
+We use GitHub in a private repository. When you work on the project, you will be added to the Team where you can create development branches for your assignment, and do pull requests against the master. You can’t push directly to the master.
+
+We use the issues and project tracking tool in GitHub for communication.
+
+IMPORTANT - follow the rules:
+
+* Create a branch of the master that you work with
+* Fetch/Pull regularly (at least daily) to keep your local copy in sync with the repository
+* Make commits with one feature/bug-fix per commit
+* Write proper commit comments in English, and follow best practice
+* Push your work to the branch continuously
+* Open pull request to merge with master - code will be reviewed by CODEOWNER
+
+## Commit message practice
+
+This is an excellent article on [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/). 
+
+### The seven rules of a great Git commit message
+1. Separate subject from body with a blank line
+2. Limit the subject line to 50 characters
+3. Capitalize the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how
