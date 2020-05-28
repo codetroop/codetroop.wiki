@@ -22,3 +22,11 @@ Marketing window with our services and a way to contact us for clients.
 ## TypeForm
 Used for applications to the community.
 
+# Tools under evaluation - should we use these?
+
+* Zenhub
+* Jira
+* Bitbucket
+* Trello
+* Figma
+* Zeplin
