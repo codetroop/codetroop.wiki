@@ -22,6 +22,9 @@ Marketing window with our services and a way to contact us for clients.
 ## TypeForm
 Used for applications to the community.
 
+## Freelancer and Fiverr
+To find and hire freelancers.
+
 # Tools under evaluation - should we use these?
 
 * Zenhub - roadmap and project tracking
