@@ -24,9 +24,12 @@ Used for applications to the community.
 
 # Tools under evaluation - should we use these?
 
-* Zenhub
-* Jira
-* Bitbucket
-* Trello
-* Figma
-* Zeplin
+* Zenhub - roadmap and project tracking
+* Jira - issue mgmt alternative to GitHub issues
+* Bitbucket - if we choose Jira, maybe go all-in on Atlassian?
+* Trello - also Atlassian, regular peeps love it
+* Figma - design web and mobile apps, incl interactive prototyping
+* Zeplin - collaborate between designers and developers
+* Medium - as a blog
+* Loom - short screen-captures with webcam video and audio for efficient, personal asynchronous communication
+* Atom - code editor with Teletype function for pair-programming online
