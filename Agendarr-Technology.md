@@ -147,10 +147,11 @@ See picture below for current high-level React component tree.
 
 `Footer component beneath App with User Feedback Form and copyright notice`
 
-# Source code versioning with GitHub
-We use GitHub in a private repository. When you work on the project, you will be added to the Team where you can create development branches for your assignment, and do pull requests against the master. You can’t push directly to the master.
+# Development process
+We use GitHub and JIRA as the main tools for development. Other tools include: Slack, Figma, Zeplin, and more.
 
-We use the issues and project tracking tool in GitHub for communication.
+## Source code versioning with GitHub
+We use GitHub in a private repository. When you work on the project, you will be added to the Team where you can create development branches for your assignment, and do pull requests against the master. You can’t push directly to the master.
 
 IMPORTANT - follow the rules:
 
@@ -161,7 +162,7 @@ IMPORTANT - follow the rules:
 * Push your work to the branch continuously
 * Open pull request to merge with master - code will be reviewed by CODEOWNER
 
-## Commit message practice
+### Commit message practice
 
 This is an excellent article on [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/). 
 
@@ -173,3 +174,9 @@ This is an excellent article on [How to Write a Git Commit Message](https://chri
 5. Use the imperative mood in the subject line
 6. Wrap the body at 72 characters
 7. Use the body to explain what and why vs. how
+
+## Issue management in JIRA
+
+We use the issues and roadmap tracking tool in JIRA for communication.
+
+When you work on the project, you will be added to JIRA where you will find the tickets to work on, with details on functionality. Use JIRA for commenting and asking questions.
