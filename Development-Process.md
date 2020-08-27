@@ -1,5 +1,13 @@
 # Operational
 
+## User Stories
+
+The ultimate guide for creating kickass user stories (with templates)
+https://codingsans.com/blog/user-stories-with-templates
+
+Writing User Stories, Examples and Templates In Agile Methodologies
+http://www.yodiz.com/blog/writing-user-stories-examples-and-templates-in-agile-methodologies/
+
 ## Definition of Done
 
 Examples from
