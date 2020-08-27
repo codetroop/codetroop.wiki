@@ -1,4 +1,4 @@
-# Process description
+# Operational
 
 ## Definition of Done
 
@@ -52,3 +52,13 @@ The second stage is Sprint, where we check the greater part of our work. Here we
 * OK from the team: UX designer, developer, software architect, project manager, product owner, QA, etc.
 * Check that no unintegrated work in progress has been left in any development or staging environment.
 * Check that TDD and continuous integration is verified and working
+
+
+# Way of Working
+
+Agile methodologies that fit Kanban and Scrum.
+
+## Retrospective
+
+Good examples at
+https://apiumhub.com/tech-blog-barcelona/agile-retrospective-ideas/
